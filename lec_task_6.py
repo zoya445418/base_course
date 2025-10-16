@@ -1,0 +1,6 @@
+a = input()
+b = input()
+c = input()
+d = input()
+e = input()
+print(f'Возраст пользователя:{a}, Пол пользователя:{b},')
